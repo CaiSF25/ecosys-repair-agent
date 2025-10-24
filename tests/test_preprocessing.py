@@ -55,7 +55,7 @@ def generate_simulated_excel(out_folder: str, region_name: str = "region_sim", s
 
 def run_tests():
     # 1) 生成模拟数据
-    out_dir = "data/raw/simulated"  # 修改为相对根目录的路径
+    out_dir = "../data/raw/simulated"  # 修改为相对根目录的路径
     Path(out_dir).mkdir(parents=True, exist_ok=True)
     excel_path = generate_simulated_excel(out_dir, region_name="region1", start_year=1990, n_years=35, total_indicators=30)
 
